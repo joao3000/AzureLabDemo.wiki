@@ -13,4 +13,3 @@ Once you’ve selected your repo, click the **OK** button in the **Continuous De
 ![Set](http://www.github.com/joao3000/AzureLabDemo/wiki/PublishCI/CI3.png)
 
 5. After this, the Azure will **fetch automatically** the changes of your repository. So, just clone your version of the repository to your computer, **make any change** and **push** the changes to the **remote repository**. The Azure automatically will deploy a new version to your web app.
-![ActiveDeploy](http://www.github.com/joao3000/AzureLabDemo/wiki/PublishCI/CI4.png)
