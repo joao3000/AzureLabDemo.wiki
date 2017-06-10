@@ -1,5 +1,5 @@
 # Publish a Web App to Azure using FTP
-1. Open your **app** in Azure Portal, choose **Settings** and then click on **Set deployment credentials**. Please remember this also will be used for your FTP deployments.
+1. Open your **app** in Azure Portal, choose **Deployment Credentials** and then click on **Set deployment credentials**. Please remember this also will be used for your FTP deployments.
 Fill with a *username* and *password*.
 ![Credentials](http://www.github.com/joao3000/AzureLabDemo/wiki/PublishFtp/ftp1.png)
 
