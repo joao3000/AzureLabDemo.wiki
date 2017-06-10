@@ -1,7 +1,7 @@
 # Publish a Web App to Azure using Visual Studio
 
 1. Open the [Azure Portal](http://portal.azure.com)
-![Azure Portal](http://www.github.com/joao3000/AzureLabDemo/wiki/PublishProfile_Res/AzurePortal.png)
+
 
 2. Click on the **New** button in the opening page
 
