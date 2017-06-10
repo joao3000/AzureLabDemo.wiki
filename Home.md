@@ -14,7 +14,7 @@ In this guide, you will learn how to quickly publish websites to your Azure prof
 For this exercise, you will need these::
 * [FREE DreamSpark Azure Account (Students)](https://azure.microsoft.com/en-us/pricing/member-offers/dreamspark-students/) **Mandatory**
 * [Azure Tools](http://azure.microsoft.com/en-us/downloads/) **Recommended**
-* [Visual Studio 2075 Community Edition](https://www.visualstudio.com/pt-br/thank-you-downloading-visual-studio/?sku=Community&rel=15) **Recommended**
+* [Visual Studio 2017 Community Edition](https://www.visualstudio.com/pt-br/thank-you-downloading-visual-studio/?sku=Community&rel=15) **Recommended**
 
 * [A copy (fork/clone) of this repository](https://github.com/joao3000/AzureLabDemo/)
 * Git client (We recommend [SourceTree](https://www.sourcetreeapp.com/download/) for Windows and MacOSX users)
